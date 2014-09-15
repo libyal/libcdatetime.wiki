@@ -32,7 +32,7 @@ To retrieve the source from the git repository make sure to install: git, acloca
 
 To download and prepare the source for building run:
 ```
-git clone https://github.com/libyal/libcdatetime/
+git clone https://github.com/libyal/libcdatetime.git
 cd libcdatetime/
 ./synclibs.sh
 ./autogen.sh
