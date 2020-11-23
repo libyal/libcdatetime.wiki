@@ -2,7 +2,6 @@ libcdatetime is a library for cross-platform C date and time functions.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
